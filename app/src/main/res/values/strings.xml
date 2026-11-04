@@ -11,4 +11,6 @@
     <string name="estado_error_escanear">Error al escanear: %1$s</string>
     <string name="estado_exito">¡Asistencia registrada con éxito!</string>
     <string name="estado_error_firebase">Error de Firebase: %1$s</string>
+    <string name="btn_logout">Cerrar Sesión</string>
+    <string name="error_qr_invalido">Código QR no válido. Debe iniciar con APEX-</string>
 </resources>

@@ -20,6 +20,16 @@
         android:layout_height="wrap_content"
         android:text="@string/tv_estado_inicial"
         android:textAlignment="center"
-        android:textSize="16sp" />
+        android:textSize="16sp"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnLogout"
+        style="?android:attr/borderlessButtonStyle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:text="@string/btn_logout"
+        android:textColor="#D32F2F" />
 
 </LinearLayout>
