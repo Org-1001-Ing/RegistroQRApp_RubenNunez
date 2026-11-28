@@ -6,11 +6,20 @@
     <string name="btn_login">Iniciar Sesión</string>
     <string name="btn_register">Registrarse</string>
     <string name="btn_escanear">Escanear Código QR</string>
+    <string name="btn_simular_qr">Simular Escaneo de QR (Prueba)</string>
     <string name="tv_estado_inicial">Presiona el botón para escanear</string>
     <string name="estado_guardando">Guardando asistencia para:\n%1$s</string>
+    <string name="estado_validando_qr">Validando código y registrando asistencia...</string>
     <string name="estado_error_escanear">Error al escanear: %1$s</string>
     <string name="estado_exito">¡Asistencia registrada con éxito!</string>
     <string name="estado_error_firebase">Error de Firebase: %1$s</string>
     <string name="btn_logout">Cerrar Sesión</string>
     <string name="error_qr_invalido">Código QR no válido. Debe iniciar con APEX-</string>
+    <string name="error_qr_expirado">Código QR inválido o expirado</string>
+    <string name="error_campos_vacios">Por favor llena todos los campos</string>
+    <string name="error_correo_invalido">Ingresa un correo electrónico válido</string>
+    <string name="error_password_corta">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="usuario_conectado">Usuario: %1$s</string>
+    <string name="usuario_desconocido">Desconocido</string>
+    <string name="cuenta_creada">Cuenta creada con éxito</string>
 </resources>

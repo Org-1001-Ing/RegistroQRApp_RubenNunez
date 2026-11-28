@@ -1,13 +1,13 @@
 {
   "project_info": {
-    "project_number": "1063829113113",
-    "project_id": "registroqr-4cc89",
-    "storage_bucket": "registroqr-4cc89.firebasestorage.app"
+    "project_number": "630849675140",
+    "project_id": "registroqrapp",
+    "storage_bucket": "registroqrapp.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:1063829113113:android:7f4d4fe387d6d254c79d88",
+        "mobilesdk_app_id": "1:630849675140:android:00303ab009f3aa048bc7d1",
         "android_client_info": {
           "package_name": "com.example.registroqrapp"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyBhbXqLHWosY9pt6AsaVtDdBjdCNkyqTgU"
+          "current_key": "AIzaSyC31psWm2Ec54N8bsORh2oA8SCm7QysPFc"
         }
       ],
       "services": {

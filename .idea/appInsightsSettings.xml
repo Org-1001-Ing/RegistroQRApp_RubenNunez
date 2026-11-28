@@ -9,9 +9,9 @@
               <option name="connection">
                 <ConnectionSetting>
                   <option name="appId" value="com.example.registroqrapp" />
-                  <option name="mobileSdkAppId" value="1:1063829113113:android:7f4d4fe387d6d254c79d88" />
-                  <option name="projectId" value="registroqr-4cc89" />
-                  <option name="projectNumber" value="1063829113113" />
+                  <option name="mobileSdkAppId" value="1:630849675140:android:00303ab009f3aa048bc7d1" />
+                  <option name="projectId" value="registroqrapp" />
+                  <option name="projectNumber" value="630849675140" />
                 </ConnectionSetting>
               </option>
               <option name="signal" value="SIGNAL_UNSPECIFIED" />
